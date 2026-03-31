@@ -1,0 +1,411 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rdf:RDF
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+    xmlns:owl="http://www.w3.org/2002/07/owl#"
+    xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns:ico="https://omeka.usi.ch/ns/ico#">
+
+    <!-- Ontologia -->
+    <owl:Ontology rdf:about="https://omeka.usi.ch/ns/ico#">
+        <dcterms:title>Vocabolario Iconoteca USI</dcterms:title>
+        <dcterms:description>Proprietà personalizzate per l'Iconoteca dell'Accademia di architettura di Mendrisio</dcterms:description>
+    </owl:Ontology>
+
+    <!-- sesso o genere -->
+    <rdf:Property rdf:about="https://omeka.usi.ch/ns/ico#sessoOGenere">
+        <rdfs:isDefinedBy rdf:resource="https://omeka.usi.ch/ns/ico#"/>
+        <rdfs:label xml:lang="it">sesso o genere</rdfs:label>
+        <rdfs:label xml:lang="en">sex or gender</rdfs:label>
+        <rdfs:comment xml:lang="it">per le persone deve essere: maschio, femmina, o intersessuato</rdfs:comment>
+        <rdfs:comment xml:lang="en">sex or gender identity of human or animal</rdfs:comment>
+    </rdf:Property>
+
+    <!-- prenome -->
+    <rdf:Property rdf:about="https://omeka.usi.ch/ns/ico#prenome">
+        <rdfs:isDefinedBy rdf:resource="https://omeka.usi.ch/ns/ico#"/>
+        <rdfs:label xml:lang="it">prenome</rdfs:label>
+        <rdfs:label xml:lang="en">given name</rdfs:label>
+        <rdfs:comment xml:lang="it">nome della persona</rdfs:comment>
+        <rdfs:comment xml:lang="en">first name or another given name of this person</rdfs:comment>
+    </rdf:Property>
+
+    <!-- cognome -->
+    <rdf:Property rdf:about="https://omeka.usi.ch/ns/ico#cognome">
+        <rdfs:isDefinedBy rdf:resource="https://omeka.usi.ch/ns/ico#"/>
+        <rdfs:label xml:lang="it">cognome</rdfs:label>
+        <rdfs:label xml:lang="en">family name</rdfs:label>
+        <rdfs:comment xml:lang="it">cognome di una persona</rdfs:comment>
+        <rdfs:comment xml:lang="en">part of full name of person</rdfs:comment>
+    </rdf:Property>
+
+    <!-- data di nascita -->
+    <rdf:Property rdf:about="https://omeka.usi.ch/ns/ico#dataDiNascita">
+        <rdfs:isDefinedBy rdf:resource="https://omeka.usi.ch/ns/ico#"/>
+        <rdfs:label xml:lang="it">data di nascita</rdfs:label>
+        <rdfs:label xml:lang="en">date of birth</rdfs:label>
+        <rdfs:comment xml:lang="it">data in cui il soggetto è nato</rdfs:comment>
+        <rdfs:comment xml:lang="en">date on which the subject was born</rdfs:comment>
+    </rdf:Property>
+
+    <!-- luogo di nascita -->
+    <rdf:Property rdf:about="https://omeka.usi.ch/ns/ico#luogoDiNascita">
+        <rdfs:isDefinedBy rdf:resource="https://omeka.usi.ch/ns/ico#"/>
+        <rdfs:label xml:lang="it">luogo di nascita</rdfs:label>
+        <rdfs:label xml:lang="en">place of birth</rdfs:label>
+        <rdfs:comment xml:lang="it">luogo in cui il soggetto è nato</rdfs:comment>
+        <rdfs:comment xml:lang="en">most specific known birth location of a person</rdfs:comment>
+    </rdf:Property>
+
+    <!-- data di morte -->
+    <rdf:Property rdf:about="https://omeka.usi.ch/ns/ico#dataDiMorte">
+        <rdfs:isDefinedBy rdf:resource="https://omeka.usi.ch/ns/ico#"/>
+        <rdfs:label xml:lang="it">data di morte</rdfs:label>
+        <rdfs:label xml:lang="en">date of death</rdfs:label>
+        <rdfs:comment xml:lang="it">data in cui il soggetto è morto</rdfs:comment>
+        <rdfs:comment xml:lang="en">date on which the subject died</rdfs:comment>
+    </rdf:Property>
+
+    <!-- luogo di morte -->
+    <rdf:Property rdf:about="https://omeka.usi.ch/ns/ico#luogoDiMorte">
+        <rdfs:isDefinedBy rdf:resource="https://omeka.usi.ch/ns/ico#"/>
+        <rdfs:label xml:lang="it">luogo di morte</rdfs:label>
+        <rdfs:label xml:lang="en">place of death</rdfs:label>
+        <rdfs:comment xml:lang="it">luogo in cui il soggetto è morto</rdfs:comment>
+        <rdfs:comment xml:lang="en">most specific known death location of a person</rdfs:comment>
+    </rdf:Property>
+
+    <!-- luogo di sepoltura -->
+    <rdf:Property rdf:about="https://omeka.usi.ch/ns/ico#luogoDiSepoltura">
+        <rdfs:isDefinedBy rdf:resource="https://omeka.usi.ch/ns/ico#"/>
+        <rdfs:label xml:lang="it">luogo di sepoltura</rdfs:label>
+        <rdfs:label xml:lang="en">place of burial</rdfs:label>
+        <rdfs:comment xml:lang="it">luogo dove il soggetto è stato sepolto o dove sono state sparse le ceneri</rdfs:comment>
+        <rdfs:comment xml:lang="en">location of grave, resting place, place of ash-scattering</rdfs:comment>
+    </rdf:Property>
+
+    <!-- paese di cittadinanza -->
+    <rdf:Property rdf:about="https://omeka.usi.ch/ns/ico#paeseDiCittadinanza">
+        <rdfs:isDefinedBy rdf:resource="https://omeka.usi.ch/ns/ico#"/>
+        <rdfs:label xml:lang="it">paese di cittadinanza</rdfs:label>
+        <rdfs:label xml:lang="en">country of citizenship</rdfs:label>
+        <rdfs:comment xml:lang="it">informazione biografica sullo Stato che riconosce l'elemento come suo cittadino</rdfs:comment>
+        <rdfs:comment xml:lang="en">the object is a country that recognizes the subject as its citizen</rdfs:comment>
+    </rdf:Property>
+
+    <!-- occupazione -->
+    <rdf:Property rdf:about="https://omeka.usi.ch/ns/ico#occupazione">
+        <rdfs:isDefinedBy rdf:resource="https://omeka.usi.ch/ns/ico#"/>
+        <rdfs:label xml:lang="it">occupazione</rdfs:label>
+        <rdfs:label xml:lang="en">occupation</rdfs:label>
+        <rdfs:comment xml:lang="it">occupazione di una persona</rdfs:comment>
+        <rdfs:comment xml:lang="en">occupation of a person</rdfs:comment>
+    </rdf:Property>
+
+    <!-- immagine -->
+    <rdf:Property rdf:about="https://omeka.usi.ch/ns/ico#immagine">
+        <rdfs:isDefinedBy rdf:resource="https://omeka.usi.ch/ns/ico#"/>
+        <rdfs:label xml:lang="it">immagine</rdfs:label>
+        <rdfs:label xml:lang="en">image</rdfs:label>
+        <rdfs:comment xml:lang="it">immagine significativa del soggetto</rdfs:comment>
+        <rdfs:comment xml:lang="en">image of relevant illustration of the subject</rdfs:comment>
+    </rdf:Property>
+
+    <!-- floruit -->
+    <rdf:Property rdf:about="https://omeka.usi.ch/ns/ico#floruit">
+        <rdfs:isDefinedBy rdf:resource="https://omeka.usi.ch/ns/ico#"/>
+        <rdfs:label xml:lang="it">floruit</rdfs:label>
+        <rdfs:label xml:lang="en">floruit</rdfs:label>
+        <rdfs:comment xml:lang="it">data alla quale si ha prova dell'attività di un soggetto</rdfs:comment>
+        <rdfs:comment xml:lang="en">date when the person was known to be active or alive</rdfs:comment>
+    </rdf:Property>
+
+    <!-- nome di nascita -->
+    <rdf:Property rdf:about="https://omeka.usi.ch/ns/ico#nomeDiNascita">
+        <rdfs:isDefinedBy rdf:resource="https://omeka.usi.ch/ns/ico#"/>
+        <rdfs:label xml:lang="it">nome di nascita</rdfs:label>
+        <rdfs:label xml:lang="en">birth name</rdfs:label>
+        <rdfs:comment xml:lang="it">nome e cognome completo di una persona alla nascita</rdfs:comment>
+        <rdfs:comment xml:lang="en">full name of a person at birth, if different from their current name</rdfs:comment>
+    </rdf:Property>
+
+    <!-- madre -->
+    <rdf:Property rdf:about="https://omeka.usi.ch/ns/ico#madre">
+        <rdfs:isDefinedBy rdf:resource="https://omeka.usi.ch/ns/ico#"/>
+        <rdfs:label xml:lang="it">madre</rdfs:label>
+        <rdfs:label xml:lang="en">mother</rdfs:label>
+        <rdfs:comment xml:lang="it">genitore di sesso femminile</rdfs:comment>
+        <rdfs:comment xml:lang="en">female parent of the subject</rdfs:comment>
+    </rdf:Property>
+
+    <!-- padre -->
+    <rdf:Property rdf:about="https://omeka.usi.ch/ns/ico#padre">
+        <rdfs:isDefinedBy rdf:resource="https://omeka.usi.ch/ns/ico#"/>
+        <rdfs:label xml:lang="it">padre</rdfs:label>
+        <rdfs:label xml:lang="en">father</rdfs:label>
+        <rdfs:comment xml:lang="it">genitore di sesso maschile</rdfs:comment>
+        <rdfs:comment xml:lang="en">male parent of the subject</rdfs:comment>
+    </rdf:Property>
+
+    <!-- lingue parlate o scritte -->
+    <rdf:Property rdf:about="https://omeka.usi.ch/ns/ico#lingueParlateOScritte">
+        <rdfs:isDefinedBy rdf:resource="https://omeka.usi.ch/ns/ico#"/>
+        <rdfs:label xml:lang="it">lingue parlate o scritte</rdfs:label>
+        <rdfs:label xml:lang="en">languages spoken, written or signed</rdfs:label>
+        <rdfs:comment xml:lang="it">lingue che una persona parla, scrive o usa</rdfs:comment>
+        <rdfs:comment xml:lang="en">language(s) that a person speaks, writes or signs</rdfs:comment>
+    </rdf:Property>
+
+    <!-- datore di lavoro -->
+    <rdf:Property rdf:about="https://omeka.usi.ch/ns/ico#datoreDiLavoro">
+        <rdfs:isDefinedBy rdf:resource="https://omeka.usi.ch/ns/ico#"/>
+        <rdfs:label xml:lang="it">datore di lavoro</rdfs:label>
+        <rdfs:label xml:lang="en">employer</rdfs:label>
+        <rdfs:comment xml:lang="it">persona od organizzazione per cui il soggetto lavora o ha lavorato</rdfs:comment>
+        <rdfs:comment xml:lang="en">person or organization for which the subject works or worked</rdfs:comment>
+    </rdf:Property>
+
+    <!-- luogo di lavoro -->
+    <rdf:Property rdf:about="https://omeka.usi.ch/ns/ico#luogoDiLavoro">
+        <rdfs:isDefinedBy rdf:resource="https://omeka.usi.ch/ns/ico#"/>
+        <rdfs:label xml:lang="it">luogo di lavoro</rdfs:label>
+        <rdfs:label xml:lang="en">work location</rdfs:label>
+        <rdfs:comment xml:lang="it">località in cui una o diverse persone sono state attive</rdfs:comment>
+        <rdfs:comment xml:lang="en">location where persons were actively participating in employment or work</rdfs:comment>
+    </rdf:Property>
+
+    <!-- lingua madre -->
+    <rdf:Property rdf:about="https://omeka.usi.ch/ns/ico#linguaMadre">
+        <rdfs:isDefinedBy rdf:resource="https://omeka.usi.ch/ns/ico#"/>
+        <rdfs:label xml:lang="it">lingua madre</rdfs:label>
+        <rdfs:label xml:lang="en">native language</rdfs:label>
+        <rdfs:comment xml:lang="it">lingua o lingue che una persona ha imparato dalla nascita</rdfs:comment>
+        <rdfs:comment xml:lang="en">language or languages a person has learned from early childhood</rdfs:comment>
+    </rdf:Property>
+
+    <!-- figlio -->
+    <rdf:Property rdf:about="https://omeka.usi.ch/ns/ico#figlio">
+        <rdfs:isDefinedBy rdf:resource="https://omeka.usi.ch/ns/ico#"/>
+        <rdfs:label xml:lang="it">figlio</rdfs:label>
+        <rdfs:label xml:lang="en">child</rdfs:label>
+        <rdfs:comment xml:lang="it">grado di parentela figlio</rdfs:comment>
+        <rdfs:comment xml:lang="en">subject has object as child</rdfs:comment>
+    </rdf:Property>
+
+    <!-- numero di figli -->
+    <rdf:Property rdf:about="https://omeka.usi.ch/ns/ico#numeroDiFigli">
+        <rdfs:isDefinedBy rdf:resource="https://omeka.usi.ch/ns/ico#"/>
+        <rdfs:label xml:lang="it">numero di figli</rdfs:label>
+        <rdfs:label xml:lang="en">number of children</rdfs:label>
+        <rdfs:comment xml:lang="it">numero di figli di una persona</rdfs:comment>
+        <rdfs:comment xml:lang="en">number of children of the person</rdfs:comment>
+    </rdf:Property>
+
+    <!-- fratello/sorella -->
+    <rdf:Property rdf:about="https://omeka.usi.ch/ns/ico#fratelloSorella">
+        <rdfs:isDefinedBy rdf:resource="https://omeka.usi.ch/ns/ico#"/>
+        <rdfs:label xml:lang="it">fratello/sorella</rdfs:label>
+        <rdfs:label xml:lang="en">sibling</rdfs:label>
+        <rdfs:comment xml:lang="it">fratello o sorella (germani, uterini o consanguinei)</rdfs:comment>
+        <rdfs:comment xml:lang="en">the subject and the object have at least one common parent</rdfs:comment>
+    </rdf:Property>
+
+    <!-- membro di -->
+    <rdf:Property rdf:about="https://omeka.usi.ch/ns/ico#membroDi">
+        <rdfs:isDefinedBy rdf:resource="https://omeka.usi.ch/ns/ico#"/>
+        <rdfs:label xml:lang="it">membro di</rdfs:label>
+        <rdfs:label xml:lang="en">member of</rdfs:label>
+        <rdfs:comment xml:lang="it">è/era membro di una specifica organizzazione</rdfs:comment>
+        <rdfs:comment xml:lang="en">organization or club to which the subject belongs</rdfs:comment>
+    </rdf:Property>
+
+    <!-- carica ricoperta -->
+    <rdf:Property rdf:about="https://omeka.usi.ch/ns/ico#caricaRicoperta">
+        <rdfs:isDefinedBy rdf:resource="https://omeka.usi.ch/ns/ico#"/>
+        <rdfs:label xml:lang="it">carica ricoperta</rdfs:label>
+        <rdfs:label xml:lang="en">position held</rdfs:label>
+        <rdfs:comment xml:lang="it">ruolo politico o pubblico svolto</rdfs:comment>
+        <rdfs:comment xml:lang="en">subject currently or formerly holds the object position or public office</rdfs:comment>
+    </rdf:Property>
+
+    <!-- persona significativa -->
+    <rdf:Property rdf:about="https://omeka.usi.ch/ns/ico#personaSignificativa">
+        <rdfs:isDefinedBy rdf:resource="https://omeka.usi.ch/ns/ico#"/>
+        <rdfs:label xml:lang="it">persona significativa</rdfs:label>
+        <rdfs:label xml:lang="en">significant person</rdfs:label>
+        <rdfs:comment xml:lang="it">persona collegata all'elemento in ogni modo possibile</rdfs:comment>
+        <rdfs:comment xml:lang="en">person linked to the item in any possible way</rdfs:comment>
+    </rdf:Property>
+
+    <!-- influenzato da -->
+    <rdf:Property rdf:about="https://omeka.usi.ch/ns/ico#influenzatoDa">
+        <rdfs:isDefinedBy rdf:resource="https://omeka.usi.ch/ns/ico#"/>
+        <rdfs:label xml:lang="it">influenzato da</rdfs:label>
+        <rdfs:label xml:lang="en">influenced by</rdfs:label>
+        <rdfs:comment xml:lang="it">elementi che hanno esercitato influenza sull'elemento</rdfs:comment>
+        <rdfs:comment xml:lang="en">this person or idea is informed by that other person or idea</rdfs:comment>
+    </rdf:Property>
+
+    <!-- nome in breve -->
+    <rdf:Property rdf:about="https://omeka.usi.ch/ns/ico#nomeInBreve">
+        <rdfs:isDefinedBy rdf:resource="https://omeka.usi.ch/ns/ico#"/>
+        <rdfs:label xml:lang="it">nome in breve</rdfs:label>
+        <rdfs:label xml:lang="en">short name</rdfs:label>
+        <rdfs:comment xml:lang="it">nome in breve di un luogo, organizzazione, persona</rdfs:comment>
+        <rdfs:comment xml:lang="en">short name of a place, organisation, person</rdfs:comment>
+    </rdf:Property>
+
+    <!-- soprannome -->
+    <rdf:Property rdf:about="https://omeka.usi.ch/ns/ico#soprannome">
+        <rdfs:isDefinedBy rdf:resource="https://omeka.usi.ch/ns/ico#"/>
+        <rdfs:label xml:lang="it">soprannome</rdfs:label>
+        <rdfs:label xml:lang="en">nickname</rdfs:label>
+        <rdfs:comment xml:lang="it">soprannome dell'entità</rdfs:comment>
+        <rdfs:comment xml:lang="en">informal name of the entity</rdfs:comment>
+    </rdf:Property>
+
+    <!-- data di sepoltura o cremazione -->
+    <rdf:Property rdf:about="https://omeka.usi.ch/ns/ico#dataDiSepoltura">
+        <rdfs:isDefinedBy rdf:resource="https://omeka.usi.ch/ns/ico#"/>
+        <rdfs:label xml:lang="it">data di sepoltura o cremazione</rdfs:label>
+        <rdfs:label xml:lang="en">date of burial or cremation</rdfs:label>
+        <rdfs:comment xml:lang="it">data del funerale, della sepoltura o della cremazione</rdfs:comment>
+        <rdfs:comment xml:lang="en">date on which the person was buried or cremated</rdfs:comment>
+    </rdf:Property>
+
+    <!-- pseudonimo -->
+    <rdf:Property rdf:about="https://omeka.usi.ch/ns/ico#pseudonimo">
+        <rdfs:isDefinedBy rdf:resource="https://omeka.usi.ch/ns/ico#"/>
+        <rdfs:label xml:lang="it">pseudonimo</rdfs:label>
+        <rdfs:label xml:lang="en">pseudonym</rdfs:label>
+        <rdfs:comment xml:lang="it">nome fittizio con cui la persona è nota</rdfs:comment>
+        <rdfs:comment xml:lang="en">alias used by someone</rdfs:comment>
+    </rdf:Property>
+
+    <!-- scuola frequentata -->
+    <rdf:Property rdf:about="https://omeka.usi.ch/ns/ico#scuolaFrequentata">
+        <rdfs:isDefinedBy rdf:resource="https://omeka.usi.ch/ns/ico#"/>
+        <rdfs:label xml:lang="it">scuola frequentata</rdfs:label>
+        <rdfs:label xml:lang="en">educated at</rdfs:label>
+        <rdfs:comment xml:lang="it">istituto scolastico frequentato</rdfs:comment>
+        <rdfs:comment xml:lang="en">educational institution attended by subject</rdfs:comment>
+    </rdf:Property>
+
+    <!-- opere rilevanti -->
+    <rdf:Property rdf:about="https://omeka.usi.ch/ns/ico#opereRilevanti">
+        <rdfs:isDefinedBy rdf:resource="https://omeka.usi.ch/ns/ico#"/>
+        <rdfs:label xml:lang="it">opere rilevanti</rdfs:label>
+        <rdfs:label xml:lang="en">notable work</rdfs:label>
+        <rdfs:comment xml:lang="it">opere significative del soggetto</rdfs:comment>
+        <rdfs:comment xml:lang="en">notable scientific, artistic or literary work</rdfs:comment>
+    </rdf:Property>
+
+    <!-- premio ricevuto -->
+    <rdf:Property rdf:about="https://omeka.usi.ch/ns/ico#premioRicevuto">
+        <rdfs:isDefinedBy rdf:resource="https://omeka.usi.ch/ns/ico#"/>
+        <rdfs:label xml:lang="it">premio ricevuto</rdfs:label>
+        <rdfs:label xml:lang="en">award received</rdfs:label>
+        <rdfs:comment xml:lang="it">premio assegnato a una persona o organizzazione</rdfs:comment>
+        <rdfs:comment xml:lang="en">award or recognition received by a person or organization</rdfs:comment>
+    </rdf:Property>
+
+    <!-- coniuge -->
+    <rdf:Property rdf:about="https://omeka.usi.ch/ns/ico#coniuge">
+        <rdfs:isDefinedBy rdf:resource="https://omeka.usi.ch/ns/ico#"/>
+        <rdfs:label xml:lang="it">coniuge</rdfs:label>
+        <rdfs:label xml:lang="en">spouse</rdfs:label>
+        <rdfs:comment xml:lang="it">persona con cui è sposato il soggetto</rdfs:comment>
+        <rdfs:comment xml:lang="en">the subject has the object as their spouse</rdfs:comment>
+    </rdf:Property>
+
+    <!-- partner -->
+    <rdf:Property rdf:about="https://omeka.usi.ch/ns/ico#partner">
+        <rdfs:isDefinedBy rdf:resource="https://omeka.usi.ch/ns/ico#"/>
+        <rdfs:label xml:lang="it">partner</rdfs:label>
+        <rdfs:label xml:lang="en">unmarried partner</rdfs:label>
+        <rdfs:comment xml:lang="it">persona con cui il soggetto intrattiene relazione senza essere sposato</rdfs:comment>
+        <rdfs:comment xml:lang="en">someone with whom the person is in a relationship without being married</rdfs:comment>
+    </rdf:Property>
+
+    <!-- identificativo ULAN -->
+    <rdf:Property rdf:about="https://omeka.usi.ch/ns/ico#identificativoULAN">
+        <rdfs:isDefinedBy rdf:resource="https://omeka.usi.ch/ns/ico#"/>
+        <rdfs:label xml:lang="it">identificativo ULAN</rdfs:label>
+        <rdfs:label xml:lang="en">Union List of Artist Names ID</rdfs:label>
+        <rdfs:comment xml:lang="it">identificativo della Union List of Artist Names sviluppato dal Getty Vocabulary Program</rdfs:comment>
+        <rdfs:comment xml:lang="en">identifier from the Getty Union List of Artist Names</rdfs:comment>
+    </rdf:Property>
+
+    <!-- identificativo VIAF -->
+    <rdf:Property rdf:about="https://omeka.usi.ch/ns/ico#identificativoViaf">
+        <rdfs:isDefinedBy rdf:resource="https://omeka.usi.ch/ns/ico#"/>
+        <rdfs:label xml:lang="it">identificativo VIAF</rdfs:label>
+        <rdfs:label xml:lang="en">VIAF ID</rdfs:label>
+        <rdfs:comment xml:lang="it">identificativo del Virtual International Authority File</rdfs:comment>
+        <rdfs:comment xml:lang="en">identifier from the Virtual International Authority File</rdfs:comment>
+    </rdf:Property>
+
+    <!-- identificativo Wikidata -->
+    <rdf:Property rdf:about="https://omeka.usi.ch/ns/ico#identificativoWikidata">
+        <rdfs:isDefinedBy rdf:resource="https://omeka.usi.ch/ns/ico#"/>
+        <rdfs:label xml:lang="it">identificativo Wikidata</rdfs:label>
+        <rdfs:label xml:lang="en">Wikidata ID</rdfs:label>
+        <rdfs:comment xml:lang="it">identificativo Wikidata dell'entità</rdfs:comment>
+        <rdfs:comment xml:lang="en">Wikidata identifier for the entity</rdfs:comment>
+    </rdf:Property>
+
+    <!-- identificativo GND -->
+    <rdf:Property rdf:about="https://omeka.usi.ch/ns/ico#identificativoGND">
+        <rdfs:isDefinedBy rdf:resource="https://omeka.usi.ch/ns/ico#"/>
+        <rdfs:label xml:lang="it">identificativo GND</rdfs:label>
+        <rdfs:label xml:lang="en">GND ID</rdfs:label>
+        <rdfs:comment xml:lang="it">autorità internazionale di identificazione - Deutsche Nationalbibliothek</rdfs:comment>
+        <rdfs:comment xml:lang="en">identifier from the Gemeinsame Normdatei authority file</rdfs:comment>
+    </rdf:Property>
+
+    <!-- identificativo idRef -->
+    <rdf:Property rdf:about="https://omeka.usi.ch/ns/ico#identificativoIdRef">
+        <rdfs:isDefinedBy rdf:resource="https://omeka.usi.ch/ns/ico#"/>
+        <rdfs:label xml:lang="it">identificativo idRef</rdfs:label>
+        <rdfs:label xml:lang="en">IdRef ID</rdfs:label>
+        <rdfs:comment xml:lang="it">identificativo idRef, sistema universitario di documentazione</rdfs:comment>
+        <rdfs:comment xml:lang="en">identifier for authority control in the French collaborative library catalog</rdfs:comment>
+    </rdf:Property>
+
+    <!-- identificativo SBN -->
+    <rdf:Property rdf:about="https://omeka.usi.ch/ns/ico#identificativoSBN">
+        <rdfs:isDefinedBy rdf:resource="https://omeka.usi.ch/ns/ico#"/>
+        <rdfs:label xml:lang="it">identificativo SBN di un autore</rdfs:label>
+        <rdfs:label xml:lang="en">SBN author ID</rdfs:label>
+        <rdfs:comment xml:lang="it">codice identificativo attribuito dal Servizio Bibliotecario Nazionale</rdfs:comment>
+        <rdfs:comment xml:lang="en">identifier issued by National Library Service (SBN) of Italy</rdfs:comment>
+    </rdf:Property>
+
+    <!-- identificativo Iconoteca -->
+    <rdf:Property rdf:about="https://omeka.usi.ch/ns/ico#identificativoIconoteca">
+        <rdfs:isDefinedBy rdf:resource="https://omeka.usi.ch/ns/ico#"/>
+        <rdfs:label xml:lang="it">identificativo Iconoteca dell&apos;Accademia di architettura</rdfs:label>
+        <rdfs:label xml:lang="en">Iconoteca dell&apos;Accademia di architettura ID</rdfs:label>
+        <rdfs:comment xml:lang="it">identificativo di un&apos;entità nell&apos;Iconoteca dell&apos;Accademia di architettura di Mendrisio</rdfs:comment>
+        <rdfs:comment xml:lang="en">identifier for an entity in the photographic repository of the Accademia di architettura di Mendrisio</rdfs:comment>
+    </rdf:Property>
+
+    <!-- URL di riferimento -->
+    <rdf:Property rdf:about="https://omeka.usi.ch/ns/ico#urlDiRiferimento">
+        <rdfs:isDefinedBy rdf:resource="https://omeka.usi.ch/ns/ico#"/>
+        <rdfs:label xml:lang="it">URL di riferimento</rdfs:label>
+        <rdfs:label xml:lang="en">reference URL</rdfs:label>
+        <rdfs:comment xml:lang="it">URL di internet come riferimento</rdfs:comment>
+        <rdfs:comment xml:lang="en">Internet URL used as reference</rdfs:comment>
+    </rdf:Property>
+
+    <!-- categoria su Commons -->
+    <rdf:Property rdf:about="https://omeka.usi.ch/ns/ico#categoriaCommons">
+        <rdfs:isDefinedBy rdf:resource="https://omeka.usi.ch/ns/ico#"/>
+        <rdfs:label xml:lang="it">categoria su Commons</rdfs:label>
+        <rdfs:label xml:lang="en">Commons category</rdfs:label>
+        <rdfs:comment xml:lang="it">nome della categoria di Wikimedia Commons contenente i file relativi a questo elemento</rdfs:comment>
+        <rdfs:comment xml:lang="en">name of the Wikimedia Commons category containing files related to this item</rdfs:comment>
+    </rdf:Property>
+
+</rdf:RDF>
